@@ -1,0 +1,48 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>payment</title>
+</head>
+<body>
+    <input type="checkbox" id="checkbox" name="payment">
+    <label for="checkbox">subscribe</label><br>
+<input type="radio" id="phonepay" name="payment">
+    <label for="phonepay">phonepay</label><br>
+<input type="radio" id="googlepay" name="payment">
+    <label for="googlepay" id="radio">googlepay</label><br>
+<input type="radio" id="canarabank" name="payment">
+    <label for="canarabank" id="radio">canarabank</label><br>
+<input type="radio" id="paypal" name="payment">
+    <label for="paypal"id="radio">paypal</label><Br>
+    
+<button id="mySubmit">submit</button>
+<p id="paymentresult"></p>
+<script>
+    const checkbox=document.getElementById("checkbox");
+    const phonepay=document.getElementById("phonepay");
+    const googlepay=document.getElementById("googlepay");
+    const canarabank=document.getElementById("canarabank");
+    const paypal=document.getElementById("paypal");
+    const paymentresult=document.getElementById("paymentresult");
+
+    mySubmit.onclick=function(){
+        if(phonepay.checked){
+            paymentresult.textContent="you can use phonepay";
+        }
+       else if(googlepay.checked){
+            paymentresult.textContent="you can use this googlepay";
+        }
+        else if(canarabank.checked){
+            paymentresult.textContent="you can pay through atm card";
+        }
+        else if(paypal.checked){
+            paymentresult.textContent="you can pay through paypal";
+        }
+    }
+
+
+
+</script>
+</body>
+</html>
